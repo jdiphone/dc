@@ -5,24 +5,8 @@
             "sourceUrl": "https://ghproxy.net/https://raw.githubusercontent.com/jdiphone/dc/main/xl"
         },
         {
-            "sourceName": "天天仓",
-            "sourceUrl": "http://ttkx.live:55"
-        },
-        {
-            "sourceName": "奇奇本地",
-            "sourceUrl": "clan://localhost/tvboxqq/本地仓.txt"
-        },
-        {
-            "sourceName": "开心本地",
-            "sourceUrl": "clan://localhost/tvboxqy/dc.json"
-        },
-        {
-            "sourceName": "多多本地",
-            "sourceUrl": "clan://localhost/tvbox/duo.json"
-        },
-        {
-            "sourceName": "本地仓",
-            "sourceUrl": "https://ghproxy.net/https://raw.githubusercontent.com/jdiphone/dc/main/bd"
+            "sourceName": "潇洒本地",
+            "sourceUrl": "clan://localhost/TVBoxOSC/本地仓/本地仓.txt"
         }
     ]
 }
