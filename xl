@@ -1,68 +1,68 @@
 {
     "urls": [
         {
-            "url": "http://www.mpanso.com/小米/DEMO.json",
-            "name": "小米"
-        },
-        {
-            "url": "http://home.jundie.top:81/top98.json",
-            "name": "🌟俊佬线路🌟"
-        },
-        {
-            "url": "http://cdn.qiaoji8.com/tvbox.json",
-            "name": "🌟巧技线路🌟"
-        },
-        {
-            "url": "http://bp.tvbox.cam/",
-            "name": "🌟小白线路🌟"
-        },
-        {
-            "url": "https://gitee.com/tvkj/tw/raw/main/svip.json",
-            "name": "🚀天微影视VIP线🚀"
-        },
-        {
-            "url": "http://ttkx.live:55/天天开心",
-            "name": "天天开心"
-        },
-        {
-            "url": "http://我不是.摸鱼儿.top",
-            "name": "摸鱼"
-        },
-        {
-            "url": "https://gh-proxy.com/https://raw.githubusercontent.com/PizazzGY/TVBox/main/api.json",
-            "name": "潇洒"
-        },
-        {
-            "url": "http://www.饭太硬.com/tv/",
+            "url": "http://www.饭太硬.net/tv/",
             "name": "饭太硬"
         },
         {
-            "url": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
-            "name": "香雅情"
-        },
-        {
-            "url": "https://700sjro44343.vicp.fun/240731/tv.json",
-            "name": "爱TV吧"
-        },
-        {
-            "url": "http://ok321.top/ok",
-            "name": "OK猫"
-        },
-        {
-            "url": "http://肥猫.com",
+            "url": "http://肥猫.net",
             "name": "肥猫"
         },
         {
-            "url": "https://s2.pub/api",
-            "name": "多多"
+            "url": "https://9763.kstore.vip/aowu.json",
+            "name": "嗷呜"
         },
         {
-            "url": "http://itvbox.cc/云星日记",
-            "name": "云星家庭"
+            "url": "http://www.y456y.com/",
+            "name": "摸鱼儿"
         },
         {
-            "url": "http://52pan.top:81/api/v3/file/get/174964/%E5%90%BE%E7%88%B1%E8%AF%84%E6%B5%8B.m3u?sign=rPssLoffquDXszCARt6UNF8MobSa1FA27XomzOluJBY%3D%3A0",
-            "name": "🌟吾爱线路🌟"
+            "url": "https://9877.kstore.space/sun.json",
+            "name": "潇洒"
+        },
+        {
+            "url": "https://yc.wya6.cn/wykj.php",
+            "name": "无意云1"
+        },
+        {
+            "url": "https://yc.wya6.cn/wyxs.php",
+            "name": "无意云2"
+        },
+        {
+            "url": "https://9280.kstore.vip/wex.json",
+            "name": "王二小"
+        },
+        {
+            "url": "clan://localhost/TVBoxOSC/本地仓/影视/api.json",
+            "name": "本地潇洒影视"
+        },
+        {
+            "url": "https://9280.kstore.vip/aiwex.json",
+            "name": "王二小AI"
+        },
+        {
+            "url": "http://hb.小虎斑.site:25252/仅供测试/",
+            "name": "小虎斑"
+        },
+        {
+            "url": "clan://localhost/小虎斑/tvbox/tvbox.json",
+            "name": "本地小虎斑"
+        },
+        {
+            "url": "http://mzrjk.top/唱戏",
+            "name": "相声戏曲"
+        },
+        {
+            "url": "https://gitee.com/tianwikeji/qxzj/raw/master/zj.json",
+            "name": "七星教育"
+        },
+        {
+            "url": "https://gitee.com/jdiphone/dc/raw/master/bc",
+            "name": "菠菜(有广告)"
+        },
+        {
+            "url": "clan://localhost/TVBoxOSC/tvbox/api.json",
+            "name": "本地潇洒单线"
         }
     ]
 }
