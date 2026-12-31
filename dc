@@ -2,7 +2,7 @@
     "storeHouse": [
         {
             "sourceName": "jd仓",
-            "sourceUrl": "https://ghproxy.net/https://raw.githubusercontent.com/jdiphone/dc/main/xl"
+            "sourceUrl": "https://git.jqka10.de5.net/xl"
         },
         {
             "sourceName": "潇洒本地",
